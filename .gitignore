@@ -1,0 +1,5 @@
+tools/pcm_analyze
+tests/test_pcm_analyze
+*.o
+*.wav
+*.pcm

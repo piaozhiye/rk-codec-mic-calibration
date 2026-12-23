@@ -1,0 +1,17 @@
+=== pcm_analyze V2.1.2 Pure C99 Unit Tests ===
+[PASS] T1_invalid_non_riff_rejected
+[PASS] T2_truncated_wav_rejected
+[PASS] T3_24bit_wav_rejected
+[PASS] T4a_32bit_pcm_rejected
+[PASS] T4b_ieee_float_rejected
+[PASS] T5a_missing_channel_map_rejected
+[PASS] T5b_overlapping_mic_ref_rejected
+[PASS] T5c_out_of_range_ch_rejected
+[PASS] T6_standard_hard_clipped_signal
+[PASS] T7_soft_flattop_below_0dbfs_detected
+[PASS] T8_unclipped_high_amp_sine_no_false_flattop
+[PASS] T9_clean_sine_peak_rms_dc_accuracy
+[PASS] T10a_1MIC_1REF_ref_first_mapping
+[PASS] T10b_2MIC_2REF_interleaved_ref_isolation
+[PASS] T10c_4MIC_2REF_on_8ch_TDM_with_unused_slots
+=== Unit Test Summary: 15 PASSED, 0 FAILED ===

@@ -1,0 +1,335 @@
+numid=52,iface=CARD,name='Headphone Jack'
+  ; type=BOOLEAN,access=r-------,values=1
+  : values=off
+numid=53,iface=CARD,name='Headset Mic Jack'
+  ; type=BOOLEAN,access=r-------,values=1
+  : values=off
+numid=54,iface=MIXER,name='Headphone Switch'
+  ; type=BOOLEAN,access=rw------,values=1
+  : values=off
+numid=32,iface=MIXER,name='ADC ALC Group 0 Left Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=31,step=0
+  : values=12
+  | dBscale-min=-18.00dB,step=1.50dB,mute=1
+numid=33,iface=MIXER,name='ADC ALC Group 0 Right Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=31,step=0
+  : values=12
+  | dBscale-min=-18.00dB,step=1.50dB,mute=1
+numid=34,iface=MIXER,name='ADC ALC Group 1 Left Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=31,step=0
+  : values=17
+  | dBscale-min=-18.00dB,step=1.50dB,mute=1
+numid=35,iface=MIXER,name='ADC ALC Group 1 Right Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=31,step=0
+  : values=17
+  | dBscale-min=-18.00dB,step=1.50dB,mute=1
+numid=36,iface=MIXER,name='ADC ALC Group 2 Left Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=31,step=0
+  : values=17
+  | dBscale-min=-18.00dB,step=1.50dB,mute=1
+numid=37,iface=MIXER,name='ADC ALC Group 2 Right Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=31,step=0
+  : values=17
+  | dBscale-min=-18.00dB,step=1.50dB,mute=1
+numid=38,iface=MIXER,name='ADC ALC Group 3 Left Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=31,step=0
+  : values=17
+  | dBscale-min=-18.00dB,step=1.50dB,mute=1
+numid=39,iface=MIXER,name='ADC ALC Group 3 Right Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=31,step=0
+  : values=17
+  | dBscale-min=-18.00dB,step=1.50dB,mute=1
+numid=40,iface=MIXER,name='ADC Group 0 HPF Cut-off'
+  ; type=ENUMERATED,access=rw------,values=1,items=2
+  ; Item #0 'Off'
+  ; Item #1 'On'
+  : values=0
+numid=41,iface=MIXER,name='ADC Group 1 HPF Cut-off'
+  ; type=ENUMERATED,access=rw------,values=1,items=2
+  ; Item #0 'Off'
+  ; Item #1 'On'
+  : values=0
+numid=42,iface=MIXER,name='ADC Group 2 HPF Cut-off'
+  ; type=ENUMERATED,access=rw------,values=1,items=2
+  ; Item #0 'Off'
+  ; Item #1 'On'
+  : values=0
+numid=43,iface=MIXER,name='ADC Group 3 HPF Cut-off'
+  ; type=ENUMERATED,access=rw------,values=1,items=2
+  ; Item #0 'Off'
+  ; Item #1 'On'
+  : values=0
+numid=12,iface=MIXER,name='ADC MIC Group 0 Left Gain'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=3,step=0
+  : values=0
+  | dBrange-
+    rangemin=0,,rangemax=0
+      | dBscale-min=0.00dB,step=0.00dB,mute=0
+    rangemin=1,,rangemax=1
+      | dBscale-min=6.60dB,step=0.00dB,mute=0
+    rangemin=2,,rangemax=2
+      | dBscale-min=13.00dB,step=0.00dB,mute=0
+    rangemin=3,,rangemax=3
+      | dBscale-min=20.00dB,step=0.00dB,mute=0
+
+numid=24,iface=MIXER,name='ADC MIC Group 0 Left Switch'
+  ; type=ENUMERATED,access=rw------,values=1,items=2
+  ; Item #0 'Work'
+  ; Item #1 'Mute'
+  : values=0
+numid=13,iface=MIXER,name='ADC MIC Group 0 Right Gain'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=3,step=0
+  : values=0
+  | dBrange-
+    rangemin=0,,rangemax=0
+      | dBscale-min=0.00dB,step=0.00dB,mute=0
+    rangemin=1,,rangemax=1
+      | dBscale-min=6.60dB,step=0.00dB,mute=0
+    rangemin=2,,rangemax=2
+      | dBscale-min=13.00dB,step=0.00dB,mute=0
+    rangemin=3,,rangemax=3
+      | dBscale-min=20.00dB,step=0.00dB,mute=0
+
+numid=25,iface=MIXER,name='ADC MIC Group 0 Right Switch'
+  ; type=ENUMERATED,access=rw------,values=1,items=2
+  ; Item #0 'Work'
+  ; Item #1 'Mute'
+  : values=0
+numid=14,iface=MIXER,name='ADC MIC Group 1 Left Gain'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=3,step=0
+  : values=0
+  | dBrange-
+    rangemin=0,,rangemax=0
+      | dBscale-min=0.00dB,step=0.00dB,mute=0
+    rangemin=1,,rangemax=1
+      | dBscale-min=6.60dB,step=0.00dB,mute=0
+    rangemin=2,,rangemax=2
+      | dBscale-min=13.00dB,step=0.00dB,mute=0
+    rangemin=3,,rangemax=3
+      | dBscale-min=20.00dB,step=0.00dB,mute=0
+
+numid=26,iface=MIXER,name='ADC MIC Group 1 Left Switch'
+  ; type=ENUMERATED,access=rw------,values=1,items=2
+  ; Item #0 'Work'
+  ; Item #1 'Mute'
+  : values=0
+numid=15,iface=MIXER,name='ADC MIC Group 1 Right Gain'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=3,step=0
+  : values=0
+  | dBrange-
+    rangemin=0,,rangemax=0
+      | dBscale-min=0.00dB,step=0.00dB,mute=0
+    rangemin=1,,rangemax=1
+      | dBscale-min=6.60dB,step=0.00dB,mute=0
+    rangemin=2,,rangemax=2
+      | dBscale-min=13.00dB,step=0.00dB,mute=0
+    rangemin=3,,rangemax=3
+      | dBscale-min=20.00dB,step=0.00dB,mute=0
+
+numid=27,iface=MIXER,name='ADC MIC Group 1 Right Switch'
+  ; type=ENUMERATED,access=rw------,values=1,items=2
+  ; Item #0 'Work'
+  ; Item #1 'Mute'
+  : values=0
+numid=16,iface=MIXER,name='ADC MIC Group 2 Left Gain'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=3,step=0
+  : values=0
+  | dBrange-
+    rangemin=0,,rangemax=0
+      | dBscale-min=0.00dB,step=0.00dB,mute=0
+    rangemin=1,,rangemax=1
+      | dBscale-min=6.60dB,step=0.00dB,mute=0
+    rangemin=2,,rangemax=2
+      | dBscale-min=13.00dB,step=0.00dB,mute=0
+    rangemin=3,,rangemax=3
+      | dBscale-min=20.00dB,step=0.00dB,mute=0
+
+numid=28,iface=MIXER,name='ADC MIC Group 2 Left Switch'
+  ; type=ENUMERATED,access=rw------,values=1,items=2
+  ; Item #0 'Work'
+  ; Item #1 'Mute'
+  : values=0
+numid=17,iface=MIXER,name='ADC MIC Group 2 Right Gain'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=3,step=0
+  : values=0
+  | dBrange-
+    rangemin=0,,rangemax=0
+      | dBscale-min=0.00dB,step=0.00dB,mute=0
+    rangemin=1,,rangemax=1
+      | dBscale-min=6.60dB,step=0.00dB,mute=0
+    rangemin=2,,rangemax=2
+      | dBscale-min=13.00dB,step=0.00dB,mute=0
+    rangemin=3,,rangemax=3
+      | dBscale-min=20.00dB,step=0.00dB,mute=0
+
+numid=29,iface=MIXER,name='ADC MIC Group 2 Right Switch'
+  ; type=ENUMERATED,access=rw------,values=1,items=2
+  ; Item #0 'Work'
+  ; Item #1 'Mute'
+  : values=0
+numid=18,iface=MIXER,name='ADC MIC Group 3 Left Gain'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=3,step=0
+  : values=0
+  | dBrange-
+    rangemin=0,,rangemax=0
+      | dBscale-min=0.00dB,step=0.00dB,mute=0
+    rangemin=1,,rangemax=1
+      | dBscale-min=6.60dB,step=0.00dB,mute=0
+    rangemin=2,,rangemax=2
+      | dBscale-min=13.00dB,step=0.00dB,mute=0
+    rangemin=3,,rangemax=3
+      | dBscale-min=20.00dB,step=0.00dB,mute=0
+
+numid=30,iface=MIXER,name='ADC MIC Group 3 Left Switch'
+  ; type=ENUMERATED,access=rw------,values=1,items=2
+  ; Item #0 'Work'
+  ; Item #1 'Mute'
+  : values=0
+numid=19,iface=MIXER,name='ADC MIC Group 3 Right Gain'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=3,step=0
+  : values=0
+  | dBrange-
+    rangemin=0,,rangemax=0
+      | dBscale-min=0.00dB,step=0.00dB,mute=0
+    rangemin=1,,rangemax=1
+      | dBscale-min=6.60dB,step=0.00dB,mute=0
+    rangemin=2,,rangemax=2
+      | dBscale-min=13.00dB,step=0.00dB,mute=0
+    rangemin=3,,rangemax=3
+      | dBscale-min=20.00dB,step=0.00dB,mute=0
+
+numid=31,iface=MIXER,name='ADC MIC Group 3 Right Switch'
+  ; type=ENUMERATED,access=rw------,values=1,items=2
+  ; Item #0 'Work'
+  ; Item #1 'Mute'
+  : values=0
+numid=20,iface=MIXER,name='ADC MICBIAS Voltage'
+  ; type=ENUMERATED,access=rw------,values=1,items=8
+  ; Item #0 'VREFx0_5'
+  ; Item #1 'VREFx0_55'
+  ; Item #2 'VREFx0_6'
+  ; Item #3 'VREFx0_65'
+  ; Item #4 'VREFx0_7'
+  ; Item #5 'VREFx0_75'
+  ; Item #6 'VREFx0_8'
+  ; Item #7 'VREFx0_85'
+  : values=7
+numid=22,iface=MIXER,name='ADC MICBIAS1'
+  ; type=BOOLEAN,access=rw------,values=1
+  : values=on
+numid=23,iface=MIXER,name='ADC MICBIAS2'
+  ; type=BOOLEAN,access=rw------,values=1
+  : values=on
+numid=21,iface=MIXER,name='ADC Main MICBIAS'
+  ; type=ENUMERATED,access=rw------,values=1,items=2
+  ; Item #0 'Off'
+  ; Item #1 'On'
+  : values=1
+numid=9,iface=MIXER,name='I2STDM Digital Loopback Mode'
+  ; type=ENUMERATED,access=rw------,values=1,items=4
+  ; Item #0 'Disabled'
+  ; Item #1 'Mode1'
+  ; Item #2 'Mode2'
+  ; Item #3 'Mode2 Swap'
+  : values=0
+numid=48,iface=MIXER,name='DAC HPMIX Left Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=1,step=0
+  : values=0
+  | dBscale-min=-6.00dB,step=6.00dB,mute=0
+numid=49,iface=MIXER,name='DAC HPMIX Right Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=1,step=0
+  : values=0
+  | dBscale-min=-6.00dB,step=6.00dB,mute=0
+numid=46,iface=MIXER,name='DAC HPOUT Left Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=30,step=0
+  : values=2
+  | dBscale-min=-39.00dB,step=1.50dB,mute=1
+numid=47,iface=MIXER,name='DAC HPOUT Right Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=30,step=0
+  : values=2
+  | dBscale-min=-39.00dB,step=1.50dB,mute=1
+numid=44,iface=MIXER,name='DAC LINEOUT Left Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=3,step=0
+  : values=0
+  | dBscale-min=-6.00dB,step=1.50dB,mute=0
+numid=45,iface=MIXER,name='DAC LINEOUT Right Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=3,step=0
+  : values=0
+  | dBscale-min=-6.00dB,step=1.50dB,mute=0
+numid=57,iface=MIXER,name='Headset Mic Switch'
+  ; type=BOOLEAN,access=rw------,values=1
+  : values=off
+numid=56,iface=MIXER,name='Main Mic Switch'
+  ; type=BOOLEAN,access=rw------,values=1
+  : values=on
+numid=4,iface=MIXER,name='Receive PATH0 Source Select'
+  ; type=ENUMERATED,access=rw------,values=1,items=4
+  ; Item #0 'From SDI0'
+  ; Item #1 'From SDI1'
+  ; Item #2 'From SDI2'
+  ; Item #3 'From SDI3'
+  : values=0
+numid=3,iface=MIXER,name='Receive PATH1 Source Select'
+  ; type=ENUMERATED,access=rw------,values=1,items=4
+  ; Item #0 'From SDI0'
+  ; Item #1 'From SDI1'
+  ; Item #2 'From SDI2'
+  ; Item #3 'From SDI3'
+  : values=1
+numid=2,iface=MIXER,name='Receive PATH2 Source Select'
+  ; type=ENUMERATED,access=rw------,values=1,items=4
+  ; Item #0 'From SDI0'
+  ; Item #1 'From SDI1'
+  ; Item #2 'From SDI2'
+  ; Item #3 'From SDI3'
+  : values=2
+numid=1,iface=MIXER,name='Receive PATH3 Source Select'
+  ; type=ENUMERATED,access=rw------,values=1,items=4
+  ; Item #0 'From SDI0'
+  ; Item #1 'From SDI1'
+  ; Item #2 'From SDI2'
+  ; Item #3 'From SDI3'
+  : values=3
+numid=55,iface=MIXER,name='Speaker Switch'
+  ; type=BOOLEAN,access=rw------,values=1
+  : values=on
+numid=8,iface=MIXER,name='Transmit SDO0 Source Select'
+  ; type=ENUMERATED,access=rw------,values=1,items=4
+  ; Item #0 'From PATH0'
+  ; Item #1 'From PATH1'
+  ; Item #2 'From PATH2'
+  ; Item #3 'From PATH3'
+  : values=0
+numid=7,iface=MIXER,name='Transmit SDO1 Source Select'
+  ; type=ENUMERATED,access=rw------,values=1,items=4
+  ; Item #0 'From PATH0'
+  ; Item #1 'From PATH1'
+  ; Item #2 'From PATH2'
+  ; Item #3 'From PATH3'
+  : values=1
+numid=6,iface=MIXER,name='Transmit SDO2 Source Select'
+  ; type=ENUMERATED,access=rw------,values=1,items=4
+  ; Item #0 'From PATH0'
+  ; Item #1 'From PATH1'
+  ; Item #2 'From PATH2'
+  ; Item #3 'From PATH3'
+  : values=2
+numid=5,iface=MIXER,name='Transmit SDO3 Source Select'
+  ; type=ENUMERATED,access=rw------,values=1,items=4
+  ; Item #0 'From PATH0'
+  ; Item #1 'From PATH1'
+  ; Item #2 'From PATH2'
+  ; Item #3 'From PATH3'
+  : values=3
+numid=50,iface=MIXER,name='vad switch'
+  ; type=BOOLEAN,access=rw------,values=1
+  : values=off
+numid=51,iface=PCM,name='PCM Clk Compensation In PPM'
+  ; type=INTEGER,access=rw------,values=1,min=-1000,max=1000,step=1
+  : values=0
+numid=10,iface=PCM,name='PCM Read Wait Time MS'
+  ; type=INTEGER,access=rw------,values=1,min=0,max=10000,step=1
+  : values=0
+numid=11,iface=PCM,name='PCM Write Wait Time MS'
+  ; type=INTEGER,access=rw------,values=1,min=0,max=10000,step=1
+  : values=0
